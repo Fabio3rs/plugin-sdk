@@ -18,6 +18,7 @@ public:
         unsigned char bMakesNoise : 1;
         unsigned char bBeingExtinguished : 1;
         unsigned char bFirstGeneration : 1;
+        unsigned char bAmaterasu : 1;
     } m_nFlags;
 private:
     char _pad0;
